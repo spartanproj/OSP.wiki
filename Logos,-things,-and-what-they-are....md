@@ -4,7 +4,7 @@
 
 ![Boxes](https://user-images.githubusercontent.com/106704354/233639504-1d1e95a3-6ccb-4898-b655-427fa6dfef9d.png)
 
-these are individual apps, install with spk install [package name]
+these are individual apps, install with osp install [package name]
 
 ### Shipyard
 
