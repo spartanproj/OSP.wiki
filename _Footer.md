@@ -1,1 +1,1 @@
-NerdOS's package manager - spk
+NerdOS's package manager - `osp`.
